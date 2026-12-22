@@ -1,0 +1,31 @@
+Five trees, 1920 contractions, 2304 ranked contractions verified.
+All 144 cycle/rank cells have weight -1 and correct affine momentum routing.
+Independent upper bound for the primary signal: -121/20
+1234 (229604467457096, 229604467457097) x 10^-14
+1243 (-141371977796254, -141371977796253) x 10^-14
+1324 (264780150535495, 264780150535496) x 10^-14
+1342 (-141371977796254, -141371977796253) x 10^-14
+1423 (264780150535495, 264780150535496) x 10^-14
+1432 (229604467457096, 229604467457097) x 10^-14
+Negative control without shifted numerator terms: zero in double.
+double weights [0, -1, 1, -1, 1, 0] finite (-812304256663499, -812304256663498) x 10^-14 log coefficient 0
+pole weights [-1, -1, 2, -1, 2, -1] finite (-882655622820297, -882655622820296) x 10^-14 log coefficient 0
+control weights [3, 3, 2, 3, 2, 3] finite (-1588515540107043, -1588515540107042) x 10^-14 log coefficient -128/3
+Six directed cycles in order ['1234', '1243', '1324', '1342', '1423', '1432']
+double traces (0, -1, 1, -1, 1, 0) quartic contraction 0
+pole traces (-1, -1, 2, -1, 2, -1) quartic contraction -12
+control traces (3, 3, 2, 3, 2, 3) quartic contraction 4
+double first three coefficients: -12 -32/3 75/2
+  infinite minus finite at rho=16: [-0.0001837325144069513, -0.0001837325144016858]
+  infinite minus finite at rho=32: [-0.0000114539917922066, -0.0000114539917922065]
+pole first three coefficients: -6 -128/3 365/4
+  infinite minus finite at rho=16: [-0.0000940745904700646, -0.0000940745904595337]
+  infinite minus finite at rho=32: [-0.0000057616993075800, -0.0000057616993075799]
+control first three coefficients: -30 128/3 -495/4
+  infinite minus finite at rho=16: [-0.0004552494430905092, -0.0004552494430694475]
+  infinite minus finite at rho=32: [-0.0000285706057013119, -0.0000285706057013118]
+Primary coefficient, normalized by 128 pi^2:
+  Limit [-8.12304256663499, -8.12304256663498]
+  rho=16 [-8.12285883412059, -8.12285883412057]
+  rho=32 [-8.12303111264320, -8.12303111264319]
+PASS. Checks apply to the expanded scalar-antighost rules.
